@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Crybaby Store — Official Lil Peep Tribute Merch</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container header-inner">
+      <div class="logo">🕊️ CRYBABY <span>STORE</span></div>
+      <div class="search-box">
+        <input type="text" id="searchInput" placeholder="Поиск по коллекциям и вещам..." />
+      </div>
+      <div class="header-actions">
+        <button class="icon-btn" id="favBtn" title="Избранное">♡ <span id="favCount">0</span></button>
+        <button class="cart-btn" id="cartBtn">🛒 Корзина (<span id="cartCount">0</span>)</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-content">
+      <span class="badge">LIMITED DROP • 2026</span>
+      <h1>HELLBOY &amp; CRYBABY COLLECTION</h1>
+      <p>Лимитированная линейка худи, лонгсливов и аксессуаров, вдохновлённая музыкой и эстетикой Lil Peep.</p>
+      <a href="#catalog" class="primary-btn">Смотреть каталог</a>
+    </div>
+  </section>
+
+  <main class="container" id="catalog">
+    <div class="toolbar">
+      <div class="filters" id="categoryFilters">
+        <button class="filter-btn active" data-category="all">Все вещи</button>
+        <button class="filter-btn" data-category="hoodie">Худи</button>
+        <button class="filter-btn" data-category="tshirt">Футболки</button>
+        <button class="filter-btn" data-category="accessory">Аксессуары</button>
+      </div>
+      <select id="sortSelect" class="sort-select">
+        <option value="default">По популярности</option>
+        <option value="asc">Цена: по возрастанию</option>
+        <option value="desc">Цена: по убыванию</option>
+      </select>
+    </div>
+
+    <div class="products-grid" id="productsGrid"></div>
+  </main>
+
+  <!-- Модальное окно выбора размера -->
+  <div class="modal" id="productModal">
+    <div class="modal-content">
+      <button class="close-modal" id="closeProductModal">×</button>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <!-- Модальное окно корзины -->
+  <div class="modal" id="cartModal">
+    <div class="modal-content">
+      <button class="close-modal" id="closeCartModal">×</button>
+      <h2>Ваша корзина</h2>
+      <div id="cartItems" class="cart-items"></div>
+      <div class="cart-footer">
+        <div class="total">Итого: <span id="cartTotal">0 ₽</span></div>
+        <button class="primary-btn" id="checkoutBtn">Оформить заказ</button>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container">
+      <p>Crybaby Store • Учебный проект (КISP-25) • В память о Gustav Elijah Åhr (1996–2017)</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
