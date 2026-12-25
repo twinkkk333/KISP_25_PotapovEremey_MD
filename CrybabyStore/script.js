@@ -5,8 +5,7 @@ const products = [
     collection: 'Hellboy (2016)',
     category: 'hoodie',
     price: 6900,
-    emoji: '🖤',
-    bg: 'linear-gradient(135deg, #2b121d, #181820)',
+    image: 'https://unsplash.com',
     desc: 'Плотное худи оверсайз из 100% хлопка (420 г/м²) с вышивкой Hellboy на груди и принтом на спине.'
   },
   {
@@ -15,9 +14,8 @@ const products = [
     collection: 'Crybaby (2016)',
     category: 'tshirt',
     price: 4200,
-    emoji: '🕊️',
-    bg: 'linear-gradient(135deg, #2b1d2e, #181820)',
-    desc: 'Белоснежный или графитовый лонгслив с фирменным контурным голубем Crybaby.'
+    image: 'https://unsplash.com',
+    desc: 'Белоснежный лонгслив свободного кроя с фирменным контурным голубем Crybaby.'
   },
   {
     id: 3,
@@ -25,9 +23,8 @@ const products = [
     collection: "Come Over When You're Sober",
     category: 'hoodie',
     price: 7400,
-    emoji: '🩷',
-    bg: 'linear-gradient(135deg, #3b182c, #181820)',
-    desc: 'Двухцветное худи в культовой розово-чёрной гамме с металлическими люверсами.'
+    image: 'https://unsplash.com',
+    desc: 'Лимитированное худи в культовой розово-чёрной гамме с металлическими люверсами.'
   },
   {
     id: 4,
@@ -35,9 +32,8 @@ const products = [
     collection: 'Singles Archive',
     category: 'tshirt',
     price: 3500,
-    emoji: '✨',
-    bg: 'linear-gradient(135deg, #1d2236, #181820)',
-    desc: 'Винтажная варёная футболка свободного кроя с неоновым принтом.'
+    image: 'https://unsplash.com',
+    desc: 'Чёрная варёная футболка оверсайз из плотного хлопка с минималистичным принтом.'
   },
   {
     id: 5,
@@ -45,9 +41,8 @@ const products = [
     collection: 'Accessories',
     category: 'accessory',
     price: 2100,
-    emoji: '🥀',
-    bg: 'linear-gradient(135deg, #2e1620, #181820)',
-    desc: 'Тёплая вязаная шапка с минималистичной вышивкой розы.'
+    image: 'https://unsplash.com',
+    desc: 'Тёплая вязаная шапка-бини в уличном стиле с вышивкой розы.'
   },
   {
     id: 6,
@@ -55,8 +50,7 @@ const products = [
     collection: 'Accessories',
     category: 'accessory',
     price: 2900,
-    emoji: '⛓️',
-    bg: 'linear-gradient(135deg, #23232e, #181820)',
+    image: 'https://unsplash.com',
     desc: 'Цепочка с кулоном из нержавеющей ювелирной стали 316L.'
   }
 ];
@@ -82,8 +76,8 @@ function renderProducts() {
 
   grid.innerHTML = list.map(p => `
     <div class="card">
-      <div class="card-cover" style="background: ${p.bg}">
-        <span>${p.emoji}</span>
+      <div class="card-cover">
+        <img src="${p.image}" alt="${p.title}" onerror="this.src='https://placehold.co'" />
         <button class="fav-toggle ${favorites.includes(p.id) ? 'active' : ''}" onclick="toggleFav(${p.id})">♥</button>
       </div>
       <div class="card-body">
@@ -113,7 +107,7 @@ function openProductModal(id) {
   selectedSize = 'L';
   const modalBody = document.getElementById('modalBody');
   modalBody.innerHTML = `
-    <div style="font-size: 56px; text-align: center; margin-bottom: 12px;">${product.emoji}</div>
+    <img src="${product.image}" alt="${product.title}" class="modal-img" />
     <div class="card-collection">${product.collection}</div>
     <h2 style="margin-bottom: 8px;">${product.title}</h2>
     <p style="color: #a8a8b8; font-size: 14px; margin-bottom: 14px;">${product.desc}</p>

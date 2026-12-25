@@ -202,19 +202,29 @@ body {
 }
 
 .card-cover {
-  height: 210px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 68px;
+  height: 260px;
+  background: #1c1c26;
   position: relative;
+  overflow: hidden;
+}
+
+.card-cover img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.35s ease;
+  display: block;
+}
+
+.card:hover .card-cover img {
+  transform: scale(1.06);
 }
 
 .fav-toggle {
   position: absolute;
   top: 12px;
   right: 12px;
-  background: rgba(13, 13, 16, 0.7);
+  background: rgba(13, 13, 16, 0.78);
   border: 1px solid #2e2e3a;
   color: #fff;
   width: 36px;
@@ -222,6 +232,7 @@ body {
   border-radius: 50%;
   cursor: pointer;
   font-size: 18px;
+  z-index: 2;
 }
 
 .fav-toggle.active {
@@ -282,7 +293,7 @@ body {
   display: none;
   position: fixed;
   inset: 0;
-  background: rgba(0, 0, 0, 0.78);
+  background: rgba(0, 0, 0, 0.82);
   align-items: center;
   justify-content: center;
   z-index: 200;
@@ -299,25 +310,37 @@ body {
   border-radius: 18px;
   max-width: 460px;
   width: 100%;
-  padding: 28px;
+  padding: 24px;
   position: relative;
+}
+
+.modal-img {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 14px;
 }
 
 .close-modal {
   position: absolute;
-  top: 14px;
-  right: 18px;
-  background: none;
-  border: none;
-  color: #aaa;
-  font-size: 28px;
+  top: 12px;
+  right: 16px;
+  background: rgba(13, 13, 16, 0.8);
+  border: 1px solid #2e2e3a;
+  border-radius: 50%;
+  width: 34px;
+  height: 34px;
+  color: #fff;
+  font-size: 22px;
   cursor: pointer;
+  z-index: 5;
 }
 
 .sizes {
   display: flex;
   gap: 10px;
-  margin: 16px 0 22px;
+  margin: 14px 0 20px;
 }
 
 .size-btn {
