@@ -54,7 +54,6 @@ npx expo install expo-image-picker
 
 • Устанавливаются модули захвата экрана и сохранения в медиатеку:bash
 npx expo install react-native-view-shot expo-media-library
-Используйте код с осторожностью.
 • Через хук useMediaLibraryPermissions() у пользователя запрашивается разрешение на запись файлов.
 • Контейнер с фото и стикером получает ссылку useRef и обязательный атрибут collapsable={false}.
 • Функция captureRef() делает снимок выбранной области, а MediaLibrary.saveToLibraryAsync() сохраняет его в галерею смартфона.
@@ -68,7 +67,7 @@ npx expo install react-native-view-shot expo-media-library
 9. Настройка статус-бара, splash-экрана и иконки (Configure status bar, splash screen and app icon)
 
 • Статус-бар: компонент <StatusBar style="light" /> из пакета expo-status-bar добавляется в корневой _layout.tsx для управления цветом системных индикаторов.
-• Иконка и Splash-экран: настраиваются в конфигурационном файле app.json (пути к изображениям в assets/images/, режим масштабирования resizeMode и цвет фона загрузки). Проверить кастомный splash-экран можно в полноценной сборке (не в Expo Go)..
+• Иконка и Splash-экран: настраиваются в конфигурационном файле app.json (пути к изображениям в assets/images/, режим масштабирования resizeMode и цвет фона загрузки). Проверить кастомный splash-экран можно в полноценной сборке (не в Expo Go).
 
 10. Дополнительные ресурсы (Learning resources)
 
