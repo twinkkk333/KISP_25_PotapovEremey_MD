@@ -21,11 +21,47 @@
   </header>
 
   <section class="hero">
-    <div class="container hero-content">
-      <span class="badge">LIMITED DROP • 2026</span>
-      <h1>HELLBOY &amp; CRYBABY COLLECTION</h1>
-      <p>Лимитированная линейка худи, лонгсливов и аксессуаров, вдохновлённая музыкой и эстетикой Lil Peep.</p>
-      <a href="#catalog" class="primary-btn">Смотреть каталог</a>
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <span class="badge">LIMITED DROP • 2026</span>
+        <h1>HELLBOY &amp; CRYBABY COLLECTION</h1>
+        <p>Лимитированная линейка худи, лонгсливов и аксессуаров, вдохновлённая музыкой и эстетикой Lil Peep.</p>
+        <div class="hero-buttons">
+          <a href="#catalog" class="primary-btn">Смотреть каталог</a>
+          <span class="hero-note">Бесплатная доставка от 5 000 ₽</span>
+        </div>
+      </div>
+
+      <!-- Постер коллекции -->
+      <div class="hero-poster">
+        <div class="poster-card">
+          <div class="poster-top">
+            <span>EST. 1996 — 2017</span>
+            <span class="poster-tag">ARCHIVE DROP</span>
+          </div>
+          <div class="poster-art">
+            <svg viewBox="0 0 240 160" width="220" height="145">
+              <defs>
+                <linearGradient id="pinkGlow" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#ff5ca8" />
+                  <stop offset="100%" stop-color="#a83279" />
+                </linearGradient>
+              </defs>
+              <circle cx="120" cy="80" r="64" fill="url(#pinkGlow)" opacity="0.22" />
+              <path d="M55 95 C45 65, 85 45, 115 70 C135 50, 175 40, 190 60 C175 75, 165 80, 185 95 C160 100, 145 92, 130 105 C110 120, 75 115, 55 95 Z" fill="none" stroke="#ff5ca8" stroke-width="3" />
+              <text x="120" y="88" text-anchor="middle" fill="#ffffff" font-size="22" font-weight="900" letter-spacing="3">CRYBABY</text>
+              <text x="120" y="108" text-anchor="middle" fill="#ff5ca8" font-size="10" font-weight="700" letter-spacing="4">HELLBOY EDITION</text>
+            </svg>
+          </div>
+          <div class="poster-bottom">
+            <div>
+              <strong>HELLBOY HOODIE V2</strong>
+              <span>100% Heavyweight Cotton</span>
+            </div>
+            <span class="poster-price">6 900 ₽</span>
+          </div>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -47,7 +83,6 @@
     <div class="products-grid" id="productsGrid"></div>
   </main>
 
-  <!-- Модальное окно выбора размера -->
   <div class="modal" id="productModal">
     <div class="modal-content">
       <button class="close-modal" id="closeProductModal">×</button>
@@ -55,7 +90,6 @@
     </div>
   </div>
 
-  <!-- Модальное окно корзины -->
   <div class="modal" id="cartModal">
     <div class="modal-content">
       <button class="close-modal" id="closeCartModal">×</button>
